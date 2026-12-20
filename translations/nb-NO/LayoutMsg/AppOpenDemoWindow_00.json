@@ -1,0 +1,6 @@
+{
+  "Sensor_Caption": "Sensoren reagerer når du nærmer deg en av\nlysets helligdommer som du ennå ikke har\nbesøkt. Gå i den retningen der signalet\ner sterkest, så finner du helligdommen.",
+  "SensorPlus_Caption": "Du kan få sensoren til å søke etter andre\nting enn lysets helligdommer. Signalet\nblir sterkere jo nærmere målet du kommer.",
+  "FootPrint_Name": "Heltens spor",
+  "FootPrint_Caption": "Nå kan du følge reisen din skritt for\nskritt på kartet. Sporene lagres for\nomtrent 256 timer med spilling. Deretter\nerstattes de eldste sporene med nye."
+}

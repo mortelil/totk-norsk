@@ -1,0 +1,14 @@
+{
+  "total": {
+    "ActorMsg": 5618,
+    "ChallengeMsg": 1097,
+    "EventFlowMsg": 33263,
+    "LayoutMsg": 1311,
+    "LocationMsg": 1709,
+    "NpcTerrorMsg": 1569,
+    "ShoutMsg": 176,
+    "StaffRollMsg": 1548,
+    "StaticMsg": 1509
+  },
+  "skjema": "5a3c153208771790cacf3f7ffe74c49b71841416e80f8b4d5aed6c30dc5819c7"
+}

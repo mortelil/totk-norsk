@@ -1,0 +1,23 @@
+{
+  "Balloon_Day": "Utrolig...",
+  "Balloon_Evening": "Puh. Tar en pause...",
+  "Balloon_Midnight": "Zzz ... Zzz ...",
+  "Balloon_Rain": "Hvor er den blitt av?",
+  "Greeting_Morning": "⟦1⟧⟦2⟧Åh, god morgen!",
+  "Greeting_Noon": "⟦1⟧⟦2⟧Hei, hvordan går det?",
+  "Greeting_Evening": "⟦1⟧⟦2⟧Ah, god kveld.",
+  "Greeting_Rain": "⟦1⟧⟦2⟧Velkommen. Takk for at du kom forbi i\ndette været.",
+  "Shiny_Day_00": "⟦1⟧Jeg undersøker ruinene igjen i dag. ⟦2⟧Det\ner vanskelig å tro at noe så stort i det\nhele tatt var oppe på himmelen ... Men\njeg hørte jo at noen enorme ruiner også\nfalt ned i Kakariko, så det er nok mer\nved historien enn vi vet. Flere forskere\ner sendt dit, så de har vel gjort en\noppdagelse nå! ⟦3⟧Er du interessert i\nruinene, bør du dra til Kakariko.",
+  "Shiny_Day_01": "⟦1⟧Det ville vært en tragedie om ruiner av\ndenne størrelsen ble stående uutforsket!\nVi må virkelig stå på. Vi kan ikke la\nforskerne i Kakariko overgå oss. ⟦2⟧⟦3⟧Jeg lar\nikke temperaturene i Gerudokløfta stå i\nveien for arbeidet mitt!",
+  "Rain_Day_00": "⟦1⟧Vi undersøker ikke ruinene når det\nregner, så på slike dager bruker jeg\ntiden på å dobbeltsjekke forsyningene.\nJeg liker å vite hva jeg har for hånden\nhvis jeg havner i knipe. Det lønner seg\nå være forberedt! ⟦2⟧Skal du gjennom\nGerudokløfta, må du sørge for å være\nforberedt og ha med deg alt du trenger.",
+  "Rain_Day_01_00": "⟦1⟧Da jeg dobbeltsjekket forsyningene,\ninnså jeg at jeg har litt mer enn jeg\ntrenger av noe. Her, jeg kan dele det\nmed deg.",
+  "Rain_Day_01_01": "⟦1⟧⟦2⟧Det er spennende å undersøke og gjøre\noppdagelser, enten det gjelder mystiske\nruiner eller bare våre egne forsyninger!",
+  "Rain_Day_02": "⟦1⟧⟦2⟧Ahhh ... Lyden av regnet som faller, er\nså beroligende, synes du ikke? Det\nholder seg fint og kjølig i Gerudokløfta\nnår det regner ...",
+  "Rain_Day_02_Thunder": "⟦1⟧⟦2⟧Hvert eneste lynnedslag skvetter jeg av!\nJeg mister helt tråden til jeg har\nkommet meg. Det lyner visst aldri i\nGerudokløfta ... ⟦3⟧⟦4⟧Kanskje jeg burde dra\ndit.",
+  "Shiny_Evening_00": "⟦1⟧Nå som jeg er ferdig med dagens arbeid,\ntar jeg meg en liten pust i bakken. ⟦2⟧Det\ner alltid mer å undersøke, så det er\nviktig å hvile når man kan! La oss gjøre\nvårt beste i morgen!",
+  "Shiny_Evening_01": "⟦1⟧Det minner meg... Jeg lurer på hva\nQuince og de andre gjør akkurat nå.",
+  "Sleep": "⟦1⟧⟦2⟧Zzz ... Zzz ...",
+  "Moving_Mornig": "⟦1⟧⟦2⟧Dette blir en god dag, det kjenner jeg\npå meg! Du kan gjerne slå følge med meg\ntil arbeidsplassen.",
+  "Moving_Evening": "⟦1⟧I dag var en virkelig produktiv dag. Du er\nvelkommen til å gå med meg hvis du vil.",
+  "Moving_Rain": "⟦1⟧⟦2⟧Hm, det ser ut som det begynner å regne.\nVi bør nok finne ly."
+}

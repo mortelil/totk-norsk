@@ -1,0 +1,8 @@
+{
+  "Name": "Jag bort kjempene",
+  "Step1": "⟦1⟧Tre kjempestore monsterbrødre⟦2⟧ har\nslått seg ned i huler ved\n⟦3⟧Cortasjøen⟦4⟧, ⟦5⟧Rodaisjøen⟦6⟧ og\n⟦7⟧Calorasjøen⟦8⟧. Hulene er rike på\nlysstein.\n\nStalleieren Kampo frykter at brødrene\nvil skremme bort kundene. Hjelp ham med\nå jage dem ut av hulene.",
+  "Step2": "Du har beseiret ett av de tre\nkjempemonstrene i hulene ved\n⟦1⟧Cortasjøen⟦2⟧, ⟦3⟧Rodaisjøen⟦4⟧ og\n⟦5⟧Calorasjøen⟦6⟧.\n\nHvis du beseirer de ⟦7⟧to⟦8⟧ andre, kan\nkanskje Kampo ved Innsjøstallen puste\nlitt lettere.",
+  "Step3": "Du har beseiret to av de tre\nkjempemonstrene i hulene ved\n⟦1⟧Cortasjøen⟦2⟧, ⟦3⟧Rodaisjøen⟦4⟧ og\n⟦5⟧Calorasjøen⟦6⟧.\n\nHvis du beseirer det ⟦7⟧siste⟦8⟧, kan\nkanskje Kampo ved Innsjøstallen puste\nlitt lettere.",
+  "AfterDefeat": "Du beseiret de tre monsterbrødrene i\nhulene ved ⟦1⟧Cortasjøen⟦2⟧,\n⟦3⟧Rodaisjøen⟦4⟧ og ⟦5⟧Calorasjøen⟦6⟧.\nNå kommer nok kundene tilbake til\nInnsjøstallen.\n\nFortell Kampo at monstrene er borte, så\nhan slipper å bekymre seg!",
+  "Complete": "Du beseiret de tre hinoxbrødrene i\nhulene ved Innsjøstallen.\n\nKampo var lettet over at turistmålene\nvar trygge igjen. Endelig kunne han\nkonsentrere seg om arbeidet ved stallen."
+}

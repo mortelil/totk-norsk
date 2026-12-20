@@ -1,0 +1,6 @@
+{
+  "Name": "Waltons skattejakt",
+  "Step01": "Walton har sendt deg på skattejakt. Han\nhar gjemt ⟦1⟧skogfolkets sverd⟦2⟧ og\n⟦3⟧skogfolkets spyd⟦4⟧ ovenfor ansiktet\ntil Dekutreet.\n\nVis Walton våpnene når du finner dem.",
+  "Step02": "Walton har sendt deg på skattejakt.\nDenne gangen har han gjemt\n⟦1⟧skogfolkets skjold⟦2⟧ nedenfor\nansiktet til Dekutreet.\n\nVis Walton skjoldet når du finner det.",
+  "Complete": "Du fant alle skattene Walton hadde\ngjemt. Han er storfornøyd og synes selv\nhan har et eget lag med å finne gode\ngjemmesteder."
+}

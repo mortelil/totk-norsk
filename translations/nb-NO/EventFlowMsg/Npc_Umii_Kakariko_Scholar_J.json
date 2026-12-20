@@ -1,0 +1,16 @@
+{
+  "Talk_Greeting_01": "⟦1⟧Morn!⟦2⟧",
+  "Talk_Greeting_02": "⟦1⟧Hei der.⟦2⟧",
+  "Talk_Greeting_03": "⟦1⟧God kveld!⟦2⟧",
+  "Ballon_02": "Jaja, tilbake til arbeidet ...",
+  "Ballon_06": "Forskning i regnvær ...",
+  "Talk_Guard_04": "⟦1⟧Har du kommet helt hit for å se\nringruinene? Du verden! Pass på hvor du\ngår, så du ikke faller ned i\n⟦2⟧avgrunnen⟦3⟧ eller kommer borti\n⟦4⟧mørkesmitten⟦5⟧.⟦6⟧⟦7⟧Skulle du\nlikevel bli rammet, finner du eksperten\nvår på mørkesmitte, ⟦8⟧Ebah⟦9⟧, ved\nteltene. ⟦10⟧Høvdingen vår er fast\nbestemt på å holde ruinene åpne for\nbesøkende. Bare hold deg unna\n⟦11⟧steintavlene⟦12⟧ i ringruinene. De\ner uerstattelige!",
+  "Talk_Guard_05": "⟦1⟧Det er ikke mange som kommer for å se\nringruinene mer enn én gang. Pass på\nhvor du går, så du ikke faller ned i\n⟦2⟧avgrunnen⟦3⟧ eller kommer borti\n⟦4⟧mørkesmitten⟦5⟧.⟦6⟧⟦7⟧Skulle du\nlikevel bli rammet, finner du eksperten\nvår på mørkesmitte, ⟦8⟧Ebah⟦9⟧, i teltet\nhans. ⟦10⟧Du kan se deg omkring så mye\ndu vil, men hold fingrene unna\n⟦11⟧steintavlene⟦12⟧ i ruinene.",
+  "Talk_Guard_06": "⟦1⟧Du kan se deg omkring så mye du vil,\nmen hold fingrene unna\n⟦2⟧steintavlene⟦3⟧ i ruinene. De er\nuerstattelige! Pass på hvor du går, så\ndu ikke faller ned i ⟦4⟧avgrunnen⟦5⟧\neller kommer borti\n⟦6⟧mørkesmitten⟦7⟧.⟦8⟧⟦9⟧Skulle du\nlikevel bli rammet, finner du eksperten\nvår på mørkesmitte, ⟦10⟧Ebah⟦11⟧, i\nteltet hans.",
+  "0000": "Steintavler?",
+  "0002": "Ha det bra.",
+  "Talk_Guard_07": "⟦1⟧Visste du at det falt fem ⟦2⟧– tell ⟦3⟧dem,\nfem – ruiner her omkring? De kalles\n⟦4⟧ringruinene. ⟦5⟧⟦6⟧Inne i ⟦7⟧fire av dem ⟦8⟧fant vi\nsteintavler ⟦9⟧med zonai-skrift. Hver ⟦10⟧⟦11⟧tavle\nforteller en annen historie. Den i denne\nruinen handler om ... skal ⟦12⟧⟦13⟧⟦14⟧vi se ...\nVind, ild, vann, lyn, tid ... ⟦15⟧⟦16⟧⟦17⟧⟦18⟧og ...\nlys! Det var ⟦19⟧det. Det står at folk med\nslike krefter kunne forsterke dem med\nhemmelige steiner og utføre ⟦20⟧⟦21⟧store\nbragder. Vil du ha mer enn et\nsammendrag, kan du lese ⟦22⟧oversettelsen\n⟦23⟧som er satt opp ved ⟦24⟧tavla. Skriften er\nså gammel at jeg ikke aner hvordan den\nleses. Men ⟦25⟧Tauro kan en god del om\nzonai, så jeg fikk ham til å skrive det\nned for meg.",
+  "Talk_Guard_18": "⟦1⟧Visste du at det falt fem ⟦2⟧– tell ⟦3⟧dem,\nfem – ruiner her omkring? De kalles\n⟦4⟧ringruinene. ⟦5⟧⟦6⟧I hver ⟦7⟧av dem fant ⟦8⟧vi\nsteintavler med ⟦9⟧zonai-skrift. Hver tavle\n⟦10⟧⟦11⟧forteller en annen historie. Den i denne\nruinen handler om ... skal vi se ⟦12⟧⟦13⟧⟦14⟧...\nVind, ild, vann, lyn, tid ... og ...\n⟦15⟧⟦16⟧⟦17⟧⟦18⟧lys! Det var det. ⟦19⟧Det står at folk med\nslike krefter kunne forsterke dem med\nhemmelige steiner og utføre store\n⟦20⟧⟦21⟧bragder. Vil du ha mer enn et\nsammendrag, kan du lese ⟦22⟧oversettelsen\nsom er ⟦23⟧satt opp ved tavla.",
+  "Talk_Guard_11": "⟦1⟧⟦2⟧Synd vi ikke kan ⟦3⟧gå inn i den svevende\nringen. ⟦4⟧Jeg vedder på at det er en tavle\nder full av spennende opplysninger.⟦5⟧",
+  "Talk_Guard_17": "⟦1⟧⟦2⟧⟦3⟧Jeg hadde lyst til å lære å lese\nzonai-skriften av ⟦4⟧Tauro⟦5⟧, men jeg bør\nvente til jeg er ferdig med oppdraget\nmitt.⟦6⟧"
+}

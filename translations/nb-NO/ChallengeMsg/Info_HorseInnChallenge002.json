@@ -1,0 +1,7 @@
+{
+  "Name": "En ubuden gjest",
+  "step1": "Ami har ikke fått sove siden noen\nskremmende monstre begynte å luske i\nskogen bak Myrstallen.\n\nHan prøvde å snike seg innpå det største\nmonsteret og ta det på senga, men det\ngikk galt. Nå kan han bare håpe at noen\nandre griper inn.",
+  "Report": "Du beseiret moblinen i skogen bak\nMyrstallen.\n\nSi fra til Ami, som ligger våken om\nnatta av frykt for monsteret.",
+  "Report2": "Ami tilbød deg ⟦1⟧ponnipoeng⟦2⟧ som takk\nfor at du beseiret monsteret.\n\nDu må fullføre registreringen hos\nStallforbundet før du kan ta imot gaven.",
+  "Complete": "Du beseiret moblinen i skogen bak\nMyrstallen.\n\nFrykten for monsteret har holdt Ami\nvåken om nettene, men nå kan han sove\ngodt igjen."
+}

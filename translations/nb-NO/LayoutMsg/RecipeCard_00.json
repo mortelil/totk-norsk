@@ -1,0 +1,12 @@
+{
+  "UseMaterial": "Ingredienser",
+  "Pa_RecipeCard_00-Pa_Recipe_00-T_NewCooking_00": "NY",
+  "Pa_RecipeCard_00-Pa_Recipe_00-T_Cookable_00": "Du har ikke nok ingredienser.",
+  "Pa_RecipeCard_00-Pa_Recipe_00-Pa_Material_00-Pa_FoodParam_00-T_MaxText_00": "Full helbredelse",
+  "RecipeCardLogNum": "⟦1⟧ andre ⟦2⟧",
+  "MaterialRecipeGuide": "Hold ingrediensene",
+  "FoodRecipeGuide": "Vis historikk",
+  "Pa_RecipeCard_00-T_Cook_00": "Retter med denne ingrediensen",
+  "RecipeComplete": "Registrert",
+  "Pa_RecipeSlideList_00-Pa_Btn_00-Pa_FoodParam_00-T_MaxText_00": "Full helbredelse"
+}

@@ -1,0 +1,19 @@
+{
+  "Greeting_Morning": "⟦1⟧⟦2⟧… God morgen.",
+  "Greeting_Noon": "⟦1⟧⟦2⟧… God dag.",
+  "Greeting_Evening": "⟦1⟧⟦2⟧… God kveld.⟦3⟧Unnskyld, jeg var litt\noppslukt av tankene mine.",
+  "Talk_00": "⟦1⟧For en underlig levning. Og se … ⟦2⟧Det er\nnoe inni. Jeg tror denne innretningen\nhar en helt spesiell hensikt, men\nhvilken, det vet ingen. ⟦3⟧Lignende\ninnretninger er funnet i Kakariko i øst\nog Tarrey nordøst for oss. Jeg må løse\ndenne gåten før forskerne der gjør det!",
+  "Talk_01": "⟦1⟧Denne levningen er en spesiell\ninnretning. Den har et stort formål som\njeg ennå ikke kjenner. ⟦2⟧Jeg må finne det\nut før forskerne i Kakariko i øst eller\nTarrey nordøst for oss! Jeg vil bli\nkjent som den som løste mysteriet.",
+  "Talk_02": "⟦1⟧Ved broen der framme er det en underlig\nkuleformet levning jeg har undersøkt.\nMen den er ikke den eneste. Lignende\nlevninger er sett to andre steder – ⟦2⟧i\nKakariko i øst og Tarrey nordøst for\noss. ⟦3⟧Kanskje jeg burde undersøke alle\nsammen og se hva de har til felles.",
+  "Talk_03": "⟦1⟧Forskerne i Kakariko i øst og Tarrey\nnordøst for oss studerer også de\nkuleformede levningene. Men jeg har\nbestemt meg for å avsløre hemmelighetene\nderes først!",
+  "Talk_08": "⟦1⟧⟦2⟧Å … Bare en drøm. ⟦3⟧Jeg har undersøkt den\nkuleformede levningen ved hengebroene\nder framme. Men andre forskere\nundersøker lignende steder i Kakariko i\nøst og Tarrey nordøst for oss. ⟦4⟧Jeg vil\nløse gåtene først, men det er så mye\narbeid igjen …⟦5⟧ Det haster sånn at jeg\nknapt får sove.",
+  "Talk_09": "⟦1⟧Jeg klarer bare å tenke på de\nkuleformede levningene. De har til og\nmed begynt å dukke opp i drømmene mine.\nJeg vil ikke tape for forskerne i\nKakariko i øst eller Tarrey nordøst for\noss. ⟦2⟧Men jeg er så søvnig …⟦3⟧",
+  "Talk_04": "⟦1⟧⟦2⟧Du klarte det! Du fikk den til å\nvirke!⟦3⟧Hvordan fikk du—⟦4⟧Vent, ikke si det. Jeg\nvil finne ut selv.",
+  "Talk_05": "⟦1⟧⟦2⟧Så hvis man legger noe på skålen der,\nblir det sugd inn …",
+  "Talk_06": "⟦1⟧⟦2⟧Hvordan i all verden fikk du den ut\nderfra?⟦3⟧Egentlig, ikke si det. Jeg vil\nfinne ut av det selv.",
+  "Moving_Mornig": "⟦1⟧Beklager, jeg er på vei til posten min.\nKan vi snakke senere?",
+  "Moving_Evening": "⟦1⟧Beklager, jeg var på vei tilbake til\nteltet. Kan vi ta det senere?",
+  "Moving_Rain": "⟦1⟧Beklager, men jeg vil søke ly for regnet\ni teltet. Kan det vente?",
+  "Balloon_Day": "Er det en slags innretning?",
+  "Balloon_Evening": "Er de alle … like?"
+}

@@ -1,0 +1,23 @@
+{
+  "Greeting_Morning": "⟦1⟧⟦2⟧Oi! Allerede morgen.",
+  "Greeting_Noon": "⟦1⟧⟦2⟧Oi! Det begynner å bli sent.",
+  "Greeting_Evening": "⟦1⟧⟦2⟧Oi! Se på klokka.",
+  "Greeting_Rain": "⟦1⟧⟦2⟧Oi! Når begynte det å regne?",
+  "Greeting_Thunder": "⟦1⟧⟦2⟧Oi! Når begynte det å tordne?",
+  "Near_0001": "Kanskje … Hudson er … opptatt …",
+  "Talk_0001": "⟦1⟧⟦2⟧Hæ? Venter du på ⟦3⟧direktør Hudson⟦4⟧? Han\nser akkurat ut som på skiltet til ⟦5⟧Hudson\nBygg⟦6⟧. Så jeg kjente ham jo igjen. Men\nhan sto og pratet, så jeg ventet og, eh,\nsovnet. ⟦7⟧I alle fall, en haug med\n⟦8⟧zonai-innretninger ⟦9⟧og andre saker falt\nrett oppå byggeplassens ⟦10⟧verksted⟦11⟧. Jeg\nhørte de trengte hjelp til å få ting i\ngang igjen, så jeg kom for å hjelpe. ⟦12⟧⟦13⟧Men\njeg må visst vente litt til, for Hudson\nholder på ennå.",
+  "Talk_0007": "⟦1⟧⟦2⟧Jeg kom for å hjelpe til med å rydde\nbort ⟦3⟧zonai-innretningene⟦4⟧. Jeg vil gjerne\nhjelpe til med å fjerne ruinene som falt\nrett på byggefirmaets verksted også. ⟦5⟧⟦6⟧Men\ndirektør Hudson står og prater med noen,\nog jeg vil helst ikke avbryte.",
+  "Talk_0026": "⟦1⟧⟦2⟧Så du fikk snakke med ⟦3⟧direktør Hudson⟦4⟧,\nja? Jeg sto her og ventet på tur til å\nslå av en prat med ham. Men jeg … endte\nmed å sovne. ⟦5⟧⟦6⟧Jeg kom for å hjelpe med å\nrydde bort ⟦7⟧zonai-innretningene⟦8⟧ og\nruinene som falt over hele ⟦9⟧verkstedet⟦10⟧.\nJeg hørte de trengte en hånd. ⟦11⟧⟦12⟧Men jeg er\nfortsatt ganske trøtt … Jeg tar nok en\nliten lur til før jeg presenterer meg.⟦13⟧⟦14⟧",
+  "Talk_0031": "⟦1⟧⟦2⟧Jeg kom for å hjelpe med å rydde bort\n⟦3⟧zonai-innretningene⟦4⟧ og ruinene som falt\nover hele ⟦5⟧verkstedet⟦6⟧. Jeg hørte de\ntrengte en hånd. ⟦7⟧⟦8⟧Men jeg er fortsatt\nganske trøtt … Jeg tar nok en liten lur\ntil før jeg presenterer meg.⟦9⟧⟦10⟧",
+  "Greeting_Morning_2": "⟦1⟧⟦2⟧God morgen.",
+  "Greeting_Noon_2": "⟦1⟧⟦2⟧Hei på deg.",
+  "Greeting_Evening_2": "⟦1⟧⟦2⟧God kveld!",
+  "Greeting_Rain_2": "⟦1⟧⟦2⟧Det kalde regnet føles så godt …",
+  "Greeting_Thunder_2": "⟦1⟧⟦2⟧Det er så mye torden. Det er vanskelig å\nkonsentrere seg.",
+  "Near_0003": "Uavbrutt!",
+  "Near_0002": "Neste på lista er …",
+  "Talk_0028": "⟦1⟧⟦2⟧Er du også her for å hjelpe til? Jeg\nhørte de trengte hjelp med å rydde bort\n⟦3⟧zonai-innretningene⟦4⟧ og ruinrestene, så\nher er jeg. Men, eh … du er jo nokså\nspinkel. Er du sikker på at du klarer\ndette? Det kommer stadig mer, så det er\nlitt av en jobb. Slitsomt kroppsarbeid,\nskjønner du. ⟦5⟧⟦6⟧Hvis du hjelper til, får du\npasse på ⟦7⟧hullene⟦8⟧ jeg lagde da jeg dro\nting ut!",
+  "Talk_0030": "⟦1⟧⟦2⟧Hei! ⟦3⟧Det er jo deg jeg møtte i landsbyen. Nå\nhar jeg endelig fått presentert meg\nordentlig for direktør Hudson. ⟦4⟧Han sa de\ntrengte hjelp, og det er langt mer enn\njeg hadde trodd! ⟦5⟧Nå har jeg sovet godt\nog er klar for tunge løft. ⟦6⟧Er du også\nher for å hjelpe? ⟦7⟧I så fall må du passe\ndeg for ⟦8⟧hullene⟦9⟧ jeg lagde mens jeg\njobbet. Du kan ramle rett ned i dem …",
+  "Talk_0037": "⟦1⟧⟦2⟧Å, hei! Det er jo deg jeg møtte i\nlandsbyen! Jeg er ny her, så det er\nhyggelig å se et kjent ansikt.",
+  "Talk_0034": "⟦1⟧⟦2⟧⟦3⟧Zonai-innretningene⟦4⟧ er spennende, men\nruinene synes jeg er enda mer spennende.\nJeg har aldri sett maken, har du? ⟦5⟧Det\nføles som viktig arbeid vi gjør her! ⟦6⟧⟦7⟧Å,\npass på at du ikke faller ned i ⟦8⟧hullene⟦9⟧\njeg lagde mens jeg jobbet."
+}

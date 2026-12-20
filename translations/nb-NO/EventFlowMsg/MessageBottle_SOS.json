@@ -1,0 +1,15 @@
+{
+  "NPC_Near_0000": "D-det kan ikke være ...",
+  "NPC_Near_0005": "*sukk* Den dumme steinen ...",
+  "NPC_Talk_0000": "⟦1⟧⟦2⟧Oi, h-hvem er du?!⟦3⟧ Vet du hva? Det er\ndet samme! Når du er her, er jeg reddet!\n⟦4⟧Uff, jeg har sittet fast her i\nevigheter! ⟦5⟧Har du ...⟦6⟧funnet brevet mitt\ni flasken og kommet for å redde meg?",
+  "NPC_Talk_0013": "⟦1⟧⟦2⟧Det virket virkelig ...⟦3⟧ Jeg visste det\nvar en liten sjanse, men det var verdt\ndet! ⟦4⟧Etter det som skjedde i\nLurelinlandsbyen,⟦5⟧ fikk jeg jo ikke fylt\nopp fiskelageret, så jeg dro ut for å\nfange min egen fisk. Da blåste det opp\ntil storm. ⟦6⟧Jeg søkte ly i denne hulen,\nmen ble stengt inne. ⟦7⟧⟦8⟧Ja, en stund var\ndet ille, men se på meg nå!⟦9⟧ Flasken\nforandret virkelig alt! ⟦10⟧Fortsetter jeg å\nha slik flaks, må det jo love godt for\nhandelen!",
+  "NPC_Talk_0001": "⟦1⟧⟦2⟧Å? ⟦3⟧Så du så ikke engang brevet mitt?⟦4⟧\nNei, selvsagt ikke ... ⟦5⟧⟦6⟧Jeg la alt håpet\nmitt i den lille flasken ...⟦7⟧men det sank\nvisst til bunns. Først angrepet på\nLurelinlandsbyen,⟦8⟧ som gjorde at jeg ikke\nfikk fylt opp fiskelageret ... Så dro\njeg ut for å fange fisk selv, men alt\njeg fikk, var en storm. ⟦9⟧Så søkte jeg ly\ni hulen, og pang, der satt jeg fast. ⟦10⟧Nå\nsier du at brevet mitt, min ENESTE\nsjanse til å komme ut, aldri fant en\nleser?⟦11⟧Det er det ene etter det andre ...\n...⟦12⟧Hæ.⟦13⟧⟦14⟧⟦15⟧Vent litt.⟦16⟧Hele poenget med brevet\nvar å få noen til å komme og hjelpe meg.\nDu er jo noen ... Du kan hjelpe meg!\n⟦17⟧Kanskje lykken endelig snur!⟦18⟧⟦19⟧⟦20⟧Ja! ⟦21⟧Ja, slik må det være!⟦22⟧Det må jo love\ngodt for handelen.",
+  "NPC_Talk_0009": "⟦1⟧⟦2⟧Men, eh ...⟦3⟧ Det ser ut som steinen\nfremdeles sperrer utgangen. Jeg trodde\njeg endelig kunne komme meg ut ...⟦4⟧Jeg\nfeiret visst litt for tidlig.",
+  "NPC_Talk_0009_2": "⟦1⟧⟦2⟧Da melder jo spørsmålet seg ...⟦3⟧Hvordan\nkom du deg inn hit?",
+  "NPC_Talk_0010": "⟦1⟧⟦2⟧*sukk*⟦3⟧Jeg trodde jeg var reddet ... Men jeg\nkommer meg ingen vei så lenge steinen er\ni veien.",
+  "NPC_Talk_0011_0": "⟦1⟧⟦2⟧Vent litt! ⟦3⟧Hvor lenge har inngangen vært\nåpen?",
+  "NPC_Talk_0011": "⟦1⟧Har du ...⟦2⟧har du flyttet steinen for meg?⟦3⟧⟦4⟧Da betyr\ndet ...⟦5⟧at jeg endelig kan komme meg ut!⟦6⟧\nÅ! Jeg må få takke deg!",
+  "NPC_Talk_0002": "⟦1⟧⟦2⟧Her, denne er til deg!⟦3⟧Jeg fant den på\nbakken her i hulen. Det hørtes bedre ut\ni hodet mitt. Det er en fin belønning,\njeg lover! Jeg hadde tenkt å ta den med\nhjem når jeg kom meg ut.",
+  "NPC_Talk_0003_00": "⟦1⟧⟦2⟧Jeg skylder deg virkelig en takk.⟦3⟧En\nliten belønning er det minste jeg kan\ngi!",
+  "NPC_Talk_0003": "⟦1⟧⟦2⟧Greit, jeg kommer meg ut herfra. ⟦3⟧Om vi\nmøtes igjen, bør du kjøpe litt fisk av\nmeg!⟦4⟧ ⟦5⟧⟦6⟧Å ...⟦7⟧det er kanskje ikke tiden for\nå drive handel, hva?⟦8⟧Uansett, takk igjen,\nog ha det!"
+}

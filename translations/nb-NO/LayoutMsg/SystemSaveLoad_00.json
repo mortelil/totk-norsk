@@ -1,0 +1,12 @@
+{
+  "0000": "Vil du lagre framgangen din?",
+  "0001": "Vil du laste inn lagringsdata?",
+  "1000": "Lagre",
+  "1001": "Last inn",
+  "Pa_CheckButton_01-T_Btn_00": "Avbryt",
+  "T_Saving_00": "Lagrer …",
+  "T_SaveFinish_00": "Framgangen er lagret.",
+  "T_AutoSave_00": "Automatisk lagring",
+  "Save": "Lagre",
+  "Load": "Last inn"
+}

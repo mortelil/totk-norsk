@@ -1,0 +1,17 @@
+{
+  "Greeting_Morning": "⟦1⟧⟦2⟧Å, god morgen. Jeg sto tidlig opp i dag\nfor å få gjort mest mulig rengjøring.",
+  "Greeting_Noon": "⟦1⟧⟦2⟧Å, hei. Jeg setter stor pris på den\nsterke sola om dagen. Da er det lett å\nse hver minste ting som må vaskes.",
+  "Greeting_Night": "⟦1⟧⟦2⟧Å, god kveld. Sola går ned, og med den\nforsvinner lysten til å vaske. Det er jo\nså vanskelig å se uten sola skinnende\nover hodet.",
+  "Greeting_MidNight": "⟦1⟧⟦2⟧Uff, beklager! Jeg duppet visst av litt.",
+  "Talk_05": "⟦1⟧⟦2⟧Det er litt av en jobb å rydde opp i\ndenne søppelhaugen ... Men jeg liker\ndet! Jeg ser bare for meg hvor fint det\nblir når jeg er ferdig, og da holder jeg\nmotet oppe!",
+  "Talk_01": "⟦1⟧⟦2⟧Hvert lille fremskritt bringer meg ett\nskritt nærmere et rent sted! Jeg liker\nfaktisk å vaske, så jeg ser på dette som\ntrening og en måte å bli flinkere på!",
+  "Talk_02": "⟦1⟧Å, det minner meg på noe. Jeg fant noe\npent som jeg gjerne vil gi deg.",
+  "Talk_06": "⟦1⟧⟦2⟧Kan jeg få dette stedet til å skinne som\nen edelsten, er det alt jeg trenger for\nå bli glad.",
+  "Talk_03": "⟦1⟧⟦2⟧Søppelhaugen er en formidabel\nmotstander. Jeg tar en liten pause nå,\nmen i morgen tidlig er jeg i gang igjen.",
+  "Talk_04": "⟦1⟧⟦2⟧Jeg skal bare hvile litt, så fortsetter\njeg. Rengjøring er faktisk en lidenskap\nfor meg. Jeg gleder meg til morgenen, så\njeg kan begynne igjen!",
+  "Balloon_Morning": "For en fin morgen.",
+  "Balloon_Noon": "Må stå på ...",
+  "Balloon_Evening": "Før det blir mørkt ...",
+  "Balloon_Night": "Bare litt til ...",
+  "Balloon_MidNight": "Zzz ... Zzz ..."
+}

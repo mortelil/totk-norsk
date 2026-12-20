@@ -1,0 +1,15 @@
+{
+  "Ready_Talk_00": "⟦1⟧⟦2⟧Dette er jo en hel haug med søppel, ikke\n⟦3⟧sant? Det er vanskelig å ikke bli\nopprørt av synet. Jeg så det på reisen\nhit, og det plaget meg så mye at jeg\nbare måtte stanse og rydde opp. Jeg\n⟦4⟧mener vi reisende har plikt til å verne\nom naturens skjønnhet og la være å\nforsøple den! Ja. Når jeg drar ⟦5⟧fra et\nsted, vil jeg at det skal være renere\nenn da jeg kom. Derfor reiser jeg til og\nmed med en kost, som du ser. Dessverre\n⟦6⟧fortsetter ⟦7⟧vindheksene å trille inn. Det\ntar jo aldri slutt. Jeg klarer ikke å\nholde tritt! Jeg vil ⟦8⟧gjerne etterlate\ndette stedet renere enn da jeg kom, så\njeg kan ikke bare overse alt dette. Jeg\n⟦9⟧tror jeg kunne fått gjort noe med det\nhvis bare disse vindheksene sluttet å\ntrille inn ...⟦10⟧",
+  "Step1_Talk_00": "⟦1⟧Vindheksene er virkelig til bry ... Når\njeg feier dem bort, kommer de rett\ntilbake. Jeg aner ikke hvordan jeg skal\nfå ryddet opp i alt sammen.⟦2⟧",
+  "Step1_Talk_02": "⟦1⟧Vindheksene fortsatte å trille inn og\ntrille inn ... Jeg ble sliten av å prøve\nå holde tritt med dem alle. ⟦2⟧Jeg kan\nprøve igjen i morgen. ⟦3⟧Men jeg vil i det\nminste feie bort noen av dem ... *sukk*\nJeg ⟦4⟧skulle ønske det fantes en måte å\nbli kvitt dem alle på ...⟦5⟧",
+  "Step1_Talk_03": "⟦1⟧Kunne jeg bare rydde bort alle\nvindheksene, kunne jeg rydde opp i alt\nannet også, bit for ⟦2⟧bit. Jeg får bare\nfortsette å jobbe til alt er gjort,\nuansett hva.⟦3⟧",
+  "Report_Talk_00": "⟦1⟧⟦2⟧Å! Vindheksene er borte!",
+  "Report_Talk_05": "⟦1⟧Å! Har du ryddet dem bort alle sammen?\nDet var så mange. Det må ha vært litt av\nen jobb! Tusen ⟦2⟧takk. Vær så god, ta\ndenne. Det er noe spesielt jeg fant mens\njeg ryddet.",
+  "Report_Talk_06": "⟦1⟧Å! Har du ryddet dem bort ⟦2⟧alle sammen?\nJeg så dem på reisen hit, og det plaget\nmeg så mye at jeg bare måtte stanse og\nfeie. Jeg mener vi reisende har plikt\ntil å ikke legge igjen søppel. Vi bør\nverne om naturens skjønnhet. For meg\n⟦3⟧betyr det å etterlate et sted renere enn\nda jeg kom. Derfor reiser jeg til og med\nmed en kost, som du ser. Men ⟦4⟧på alle\nreisene mine har ingen før gjort\nrengjøringen for meg! ⟦5⟧Vær så god, ta\ndenne. Det er noe spesielt jeg fant mens\njeg feide.",
+  "Report_Talk_01": "⟦1⟧⟦2⟧Hæ? Vesken din er full. Jeg vil gjerne\ngi deg et skjold, men først må du få\nplass til det!",
+  "Report_Talk_04": "⟦1⟧⟦2⟧Der er du jo! Dette er belønningen jeg\nskulle gi deg sist. Tenk at jeg fant den\nmens jeg ryddet!",
+  "Report_Talk_02": "⟦1⟧⟦2⟧Nå som alle vindheksene er borte, klarer\njeg å rydde opp i resten på egen hånd.\nOverlat det til meg!",
+  "Balloon_Ready": "Det tar aldri slutt ...",
+  "Balloon_Step1": "For en plage ...",
+  "Balloon_Report": "Alle vindheksene ..."
+}

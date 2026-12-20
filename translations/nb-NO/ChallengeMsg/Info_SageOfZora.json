@@ -1,0 +1,21 @@
+{
+  "Name": "Sidon av zorafolket",
+  "MeetParkShido": "Etter Omveltningen begynte det å regne\nslam over Zorariket. Den illeluktende\nsøla har ført til store lidelser.\n\nYona, forloveden til zoraprinsen,\nfortalte deg om problemene i riket. Hun\nba deg møte ⟦1⟧Sidon⟦2⟧ på Miphas plass\npå toppen av Ploymusfjellet.",
+  "ResearchZora": "Du møtte Sidon på Miphas plass. Han tror\nslammet kommer fra himmelen og har bedt\nhistorikeren Jiahto undersøke gamle\nskrifter og ruinene som har falt ned.\n\nKanskje ⟦1⟧Jiahto⟦2⟧ ved Totosjøen vet\nnoe om prinsesse Zelda.",
+  "InterimReportToShido": "Etter å ha snakket med Jiahto og\nzorabarna fant du kong Dorephan. Han ble\nskadet da en som lignet prinsesse Zelda,\nslapp et monster løs på ham. Slammet,\nmonsteret og prinsessen ser alle ut til\nå ha en forbindelse til himmelen.\n\nDette vil nok ⟦1⟧Sidon⟦2⟧ gjerne høre.",
+  "InterimReportToShido_Ex": "Du møtte kong Dorephan i Den uberørte\nhelligdommen. Han ble skadet da en som\nlignet prinsesse Zelda, slapp et monster\nløs på ham. Både slammet, monsteret og\nprinsessen ser ut til å ha en\nforbindelse til himmelen.\n\nDette vil nok ⟦1⟧Sidon⟦2⟧ gjerne høre.",
+  "FindWaterBridge": "Du fortalte Sidon hva kong Dorephan\nhadde sagt. Både sporene etter prinsesse\nZelda og det ødeleggende slammet peker\nmot himmelen over riket.\n\nDu og Sidon har samme mål. Si fra til\nham om du finner spor etter\n⟦1⟧vannbrua⟦2⟧ som forbinder Zorariket\nmed himmelen.",
+  "ReportToParkShido": "En lyssøyle dukket opp i Østre\nvannmagasin. Innskriften på den\nreparerte steintavlen tyder på at søylen\nviser vei til vannbrua.\n\nFortell ⟦1⟧Sidon⟦2⟧ om dette. Du finner\nham på Miphas plass.",
+  "DefeatLakeBoss": "Da du fortalte Sidon om lyssøylen i\nØstre vannmagasin, gikk et\n⟦1⟧slammonster⟦2⟧ til angrep.\n\nSlå angrepet tilbake sammen med Sidon.",
+  "GoToLakeShido": "Med Sidons hjelp beseiret du monsteret.\nYona fikk prinsen til å møte frykten for\nå miste noen han er glad i. Nå er han\nklar til å undersøke ⟦1⟧vannbrua⟦2⟧\nsammen med deg.\n\nSidon venter ved lyssøylen⟦3⟧⟦4⟧ i Østre\nvannmagasin.",
+  "GoToUnderLake": "Sidon svømte så kraftig at det oppsto en\nvirvel i vannet. På bunnen kom det til\nsyne noe som ligner en inngang.\n\nKanskje den fører til nye spor etter\n⟦1⟧vannbrua⟦2⟧. Hopp ned i virvelen og\nundersøk saken.",
+  "SearchRemains": "Da du hoppet ned i virvelen, kom du til\net enormt rom fullt av gamle ruiner.\n\nKanskje du finner et spor etter\n⟦1⟧vannbrua⟦2⟧ her.",
+  "GoToBeforeDungeon": "Da du aktiverte en underlig innretning i\nDet gamle zoravannverket, sprutet vannet\nut av ruinene høyt der oppe.\n\nMed ⟦1⟧zorarustningen⟦2⟧ på kan selv en\nhylianer svømme opp fossen.",
+  "GoToBeforeDungeon_00": "Da du aktiverte en underlig innretning i\nDet gamle zoravannverket, strømmet\nvannet ned fra ruinene høyt der oppe og\ndannet en enorm foss.\n\nSelv en hylianer kan svømme opp fosser\nmed ⟦1⟧zorarustningen⟦2⟧ som Yona tok på\nseg å reparere …",
+  "GoToDungeonStart": "Du dro for å utforske himmeløya. Nå står\ndu ved veldige ruiner som kanskje\nskjuler svarene du leter etter.\n\nFølg etter Sidon, som har gått i\nforveien.",
+  "TryOneTank": "Du tok deg opp fossen og inn i ruinene.\nDer fant du kilden til slammet som\nplager zoraene.\n\nSidon tror vannet i de enorme\n⟦1⟧vannkarene⟦2⟧ kan skylle bort søla.",
+  "GoToBossArea": "Du tømte vannkarene over slammet, men\ndet trengs enda mer vann for å skylle\nalt bort. En ⟦1⟧gåtefull stemme pekte ut\nnoen steder⟦2⟧ der dere kanskje finner\nhjelp.\n\nÅpne alle kranene sammen med Sidon.",
+  "DefeatBoss": "Da dere skylte bort slammet med vannet\nfra karene, dukket et monster opp av\nsøla. Det må være dette uhyret som lager\nalt slammet!\n\nGjør slutt på det sammen med Sidon.",
+  "TouchSecretStone": "Du og Sidon beseiret monsteret som laget\nslammet. Restene av søla løste seg opp,\nog faren er over for zoraene.\n\nSidon stirrer på den underlige steinen\nsom kom til syne da slammet forsvant.",
+  "Complete": "Med monsteret beseiret er slammet borte\nog freden tilbake i Zorariket. Sidon har\nvåknet som en av de vise.\n\nHan lover å samle folket sitt til støtte\nfor deg. Nå er det zoraenes tur til å\nhjelpe helten sin."
+}

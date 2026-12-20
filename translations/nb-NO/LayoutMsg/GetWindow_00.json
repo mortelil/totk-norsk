@@ -1,0 +1,14 @@
+{
+  "Pa_InfoCapture_00-Pa_FoodParam_00-T_MaxText_00": "Full helbredelse",
+  "Pa_Info_00-Pa_FoodParam_00-T_MaxText_00": "Full helbredelse",
+  "T_PouchGuide_00": "Utstyr",
+  "T_NewCooking_00": "Ny",
+  "Pa_InfoCapture_00-Pa_FoodParamEnergy_00-T_MaxText_00": "Energipåfyll",
+  "Pa_Info_00-Pa_FoodParamEnergy_00-T_MaxText_00": "Energipåfyll",
+  "T_NewCooking_01": "Ny",
+  "CouldNotPutWeapon": "Du har ikke plass til flere nærkampvåpen.",
+  "CouldNotPutShield": "Du har ikke plass til flere skjold.",
+  "CouldNotPutBow": "Du har ikke plass til flere slike.",
+  "CouldNotPutFood": "Du har ikke plass til flere retter.",
+  "CouldNotPutArmor": "Du har ikke plass til flere rustninger."
+}

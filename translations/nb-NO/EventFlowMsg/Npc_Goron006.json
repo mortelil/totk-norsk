@@ -1,0 +1,14 @@
+{
+  "Near": "Den Yunobo ...",
+  "NakedPlayer": "Du ser ut som en kvist!",
+  "Talk_00": "⟦1⟧⟦2⟧Yunobo ser alltid ut til å be deg om\nfryktelig ⟦3⟧mye. Han er en enkel kar, så\ndu kan ikke regne med ham til alt. Men\ner det en jobb som må gjøres, sørger han\nfor at den blir gjort. Støter du på en\nvegg, er det ingen bedre tid å rope på\nham.",
+  "Talk_05": "⟦1⟧Enda viktigere ...",
+  "Talk_08": "⟦1⟧Hadde det ikke vært for denne dumme\nryggen min, skulle jeg ha hjulpet til\nbåde her og ⟦2⟧der. Men likevel ...⟦3⟧",
+  "Talk_03": "⟦1⟧⟦2⟧Yunobo pleide alltid å mase på meg.\n«Sjef, det ene» og «sjef, det andre». Se\npå ham nå! En vokter! Han har alltid\nvært en enkel kar, så du kan ikke alltid\nregne med ham til ⟦3⟧⟦4⟧alt. Men er det en\njobb som må gjøres, sørger han for at\nden blir gjort. Støter du på en vegg, er\ndet ingen bedre tid å rope på ham.",
+  "Talk_02": "⟦1⟧⟦2⟧⟦3⟧Yunobo pleide alltid å mase på meg.\n«Sjef, det ene» og «sjef, det andre». Se\npå ham nå! En vokter!⟦4⟧",
+  "Talk_04": "⟦1⟧⟦2⟧Men når han virkelig vil, får han jobben\ngjort. Støter du på en vegg, er det\ningen bedre tid å rope på ham.",
+  "TerrorExplosion": "Oi!",
+  "TerrorLightning": "Oi!",
+  "TerrorFire": "Nok med det!",
+  "ClearTerrorEnemy": "Hva var det?"
+}

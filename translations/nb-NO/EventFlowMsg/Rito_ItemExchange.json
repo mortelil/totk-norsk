@@ -1,0 +1,21 @@
+{
+  "Near01": "Hva skal jeg gjøre?",
+  "Talk00_00": "⟦1⟧⟦2⟧Å, hei! ⟦3⟧Det var du som hjalp Tulin med å redde\nlandsbyen. Vi ⟦4⟧står i stor gjeld til deg!",
+  "Talk00_01": "⟦1⟧Jeg tror vi møttes ved\nTabantha-brostallen. Husker du meg? Jeg\n⟦2⟧⟦3⟧kunne ikke forestilt meg da at det var\ndu som skulle redde landsbyen vår!",
+  "Talk01": "⟦1⟧Nå som snøstormen har løyet, samler vi\nopp maten og materialene vi før hadde\nrikelig av. De ⟦2⟧andre arbeider sammen om\nå frakte forsyninger til landsbyen. Jeg\nstyrer hele prosessen herfra.",
+  "Talk02": "⟦1⟧Når vi snakker om det ⟦2⟧... Huck skulle ha\nbrakt meg litt mat, men jeg har ikke\nsett ⟦3⟧ham. Han sa han skulle hente mat\nfra ⟦4⟧Snøslettestallen⟦5⟧ på\nTabantha-tundraen, nordøst herfra. ⟦6⟧⟦7⟧Jeg\nhåper ikke det hendte ham ⟦8⟧noe på vei\ntilbake til ⟦9⟧landsbyen.",
+  "Talk02_01": "⟦1⟧⟦2⟧Å, glem det. Jeg ⟦3⟧tenkte bare på en venn\nsom ennå ikke har kommet tilbake.",
+  "Talk03": "⟦1⟧⟦2⟧Når vi snakker om det, fortalte Huck at\ndu beskyttet maten vår mot ⟦3⟧monstre. Det\nvar svært snilt ⟦4⟧gjort. Takket være deg\nser det ut til at vi får litt ekstra på\nlager.",
+  "Talk04": "⟦1⟧⟦2⟧Du har vel ikke noe ekstra mat du kunne\ntenke deg å avse? Matlagrene ser ⟦3⟧bedre\nut nå som snøstormen har stanset, men de\nkunne vært enda bedre. Har du mat til\novers, bytter ⟦4⟧jeg den gjerne mot\nforsyninger. ⟦5⟧Jeg ⟦6⟧kunne for eksempel\n⟦7⟧⟦8⟧⟦9⟧tilby 10 piler for ⟦10⟧tre lysende\n⟦11⟧⟦12⟧hulefisker. De er ikke ⟦13⟧⟦14⟧vanskelige å\nfinne om du leter i huler.",
+  "Talk05_00_00": "⟦1⟧⟦2⟧Å, så du har ikke nok akkurat nå.",
+  "Talk05_00_01": "⟦1⟧Du har visst ikke så mange akkurat nå.",
+  "Talk05": "⟦1⟧⟦2⟧Skulle du komme over ⟦3⟧lysende hulefisker⟦4⟧\ndu har til overs, tar jeg gjerne tre av\ndem i bytte mot ⟦5⟧piler⟦6⟧ når som helst.",
+  "Talk06": "⟦1⟧⟦2⟧Å! Du har altså minst tre ⟦3⟧lysende\nhulefisker ⟦4⟧⟦5⟧med deg. Vil du bytte dem mot\n⟦6⟧10 ⟦7⟧piler?",
+  "0001": "Avtale!",
+  "Talk07": "⟦1⟧⟦2⟧Takk. Det hjelper virkelig! Her er\n⟦3⟧10 piler, ⟦4⟧som lovet.",
+  "Talk08": "⟦1⟧⟦2⟧Å ja! ⟦3⟧Har du annen mat til overs? ⟦4⟧⟦5⟧Frostørret⟦6⟧\nog lyshatt ⟦7⟧er de ⟦8⟧smås favorittmat, så vi\nfår aldri nok her. Finner du noe av ⟦9⟧⟦10⟧det\ntil overs, kan du bringe det til meg, så\ngir jeg deg flere ⟦11⟧piler ⟦12⟧i bytte. ⟦13⟧Takk på\nforhånd!",
+  "0002": "Jeg står over.",
+  "Talk10": "⟦1⟧⟦2⟧Jeg skjønner ⟦3⟧⟦4⟧... Om du ombestemmer deg,\nstår tilbudet om mat i bytte ⟦5⟧mot ⟦6⟧piler\nalltid ved lag.",
+  "Near02": "Jeg ville gitt nesten hva som helst for\nmat ...",
+  "Talk11": "⟦1⟧⟦2⟧Nå trenger vi bare å skaffe så mye mat\nsom mulig. Kan ⟦3⟧⟦4⟧du avse tre ⟦5⟧lysende\nhulefisker, gir ⟦6⟧jeg deg 10 piler ⟦7⟧i\nbytte. ⟦8⟧De er ikke vanskelige å finne om\ndu leter i huler."
+}

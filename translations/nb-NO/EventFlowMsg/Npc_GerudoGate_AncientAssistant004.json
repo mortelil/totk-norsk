@@ -1,0 +1,23 @@
+{
+  "Greeting_Morning": "⟦1⟧⟦2⟧God morgen.",
+  "Greeting_Noon": "⟦1⟧⟦2⟧God dag.",
+  "Greeting_Evening": "⟦1⟧⟦2⟧God kveld.",
+  "Greeting_Midnight": "⟦1⟧⟦2⟧Mmm.⟦3⟧ Hva gjør du ute så sent?",
+  "Greeting_Rain": "⟦1⟧⟦2⟧Det er litt kjølig …",
+  "Talk_00": "⟦1⟧Jaså …⟦2⟧ Er du kanskje reisende? Jeg har\nslått leir her for å undersøke de digre\nruinene som falt ved inngangen til\nGerudokløfta, like her framme.",
+  "0000": "Digre ruiner?",
+  "0001": "Gerudokløfta?",
+  "0002": "Ha det bra.",
+  "Talk_10": "⟦1⟧Gerudokløfta er en enorm kløft mot sør.\nDen leder til Gerudoørkenen, der du\nfinner Gerudo-byen.",
+  "Talk_04": "⟦1⟧⟦2⟧I det siste har dagene i Gerudokløfta\nvært stekende hete og nettene iskalde.\nDu går fort i bakken om du ikke er\nforberedt på ekstremværet. Jeg har for\neksempel vært nøye med hva jeg spiser\nfor å tåle disse temperaturene.",
+  "Talk_05": "⟦1⟧Vil du vite mer, kan du snakke med jenta\ni teltet der borte. Hun kan nok svare på\nspørsmålene dine.",
+  "Talk_11": "⟦1⟧⟦2⟧Det har falt stein og ruiner overalt\nsiden omveltningen, men ruinene ved\ngrensen er særlig enorme. Vi har slått\nleir her for å undersøke stedet grundig.\nKlimaet er svært hardt her, men vi gjør\ninteressante funn hver dag, så det er\nverdt det!",
+  "Talk_07": "⟦1⟧Liker du de særegne ruinene her framme,\nkan du også være interessert i Kakariko\nøst for oss. De mange ruinene der er\nfascinerende og absolutt verdt et besøk.",
+  "Talk_12": "⟦1⟧Hold øye med andre forskere og reisende.\nSkal du gjennom Gerudokløfta, kan du\nmøte noen som har nyttige opplysninger å\ndele!",
+  "Talk_09": "⟦1⟧Å, det er den unge karen fra sist. Har\ndu litt tid, bør du ta en titt på de\ndigre ruinene ved grensen til\nGerudokløfta. Det er litt av et syn!",
+  "Talk_13": "⟦1⟧Var det noe mer?",
+  "Talk_14": "⟦1⟧La meg få komme meg dit jeg skal, da.",
+  "Fukidashi_01": "Fascinerende …",
+  "Fukidashi_02": "Zzz … zzz …",
+  "Talk_05_2": "⟦1⟧⟦2⟧Vi hadde en fantastisk kokk, Fenlin, men\nhun er på besøk i Gerudo-byen. Nå som\njeg tenker meg om, burde hun ha vært\ntilbake allerede …"
+}

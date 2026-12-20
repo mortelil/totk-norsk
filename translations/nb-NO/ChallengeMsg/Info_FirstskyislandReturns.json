@@ -1,0 +1,10 @@
+{
+  "Name": "Sagnet om Den store himmeløya",
+  "BeforeGame": "Du fulgte lyssøylen til taket på Tidens\ntempel. Der fant du et\nforvalterkonstrukt som leder en seremoni\nder besøkende blir satt på prøve.\n\n⟦1⟧Snakk med konstruktet⟦2⟧ når du er\nklar til å prøve deg.",
+  "ReturnReady": "Du besto ikke prøven.\n\nSnakk med konstruktet for å prøve igjen.",
+  "InGameWhenActiveTorchNumIs0": "Seremonien er i gang. ⟦1⟧Tenn alle\nbålene på øya⟦2⟧ uten å sette foten noe\nannet sted enn på tempeltaket. Du må bli\nferdig før klokka ringer kl. 19.00.\n\nDet er ⟦3⟧tre⟦4⟧ bål igjen.",
+  "InGameWhenActiveTorchNumIs1": "Seremonien er i gang. ⟦1⟧Tenn alle\nbålene på øya⟦2⟧ uten å sette foten noe\nannet sted enn på tempeltaket. Du må bli\nferdig før klokka ringer kl. 19.00.\n\nDet er ⟦3⟧to⟦4⟧ bål igjen.",
+  "InGameWhenActiveTorchNumIs2": "Seremonien er i gang. ⟦1⟧Tenn alle\nbålene på øya⟦2⟧ uten å sette foten noe\nannet sted enn på tempeltaket. Du må bli\nferdig før klokka ringer kl. 19.00.\n\nDet er ⟦3⟧ett⟦4⟧ bål igjen.",
+  "GameClear": "Alle bålene er tent. ⟦1⟧Dra tilbake til\nkonstruktet og gi beskjed.⟦2⟧\n\nHusk å komme tilbake før tiden går ut\nuten å sette føttene på bakken.",
+  "Complete": "Du tente alle bålene og vendte tilbake\ntil forvalterkonstruktet. Det fortalte\nhvordan Tidens tempel og Den store\nhimmeløya en gang lå på overflaten og\nble løftet opp på himmelen for å være i\nsikkerhet.\n\nDu fikk også et stoff med zonaienes\nvåpenskjold."
+}

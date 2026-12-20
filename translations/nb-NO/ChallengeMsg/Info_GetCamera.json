@@ -1,0 +1,7 @@
+{
+  "Name": "Med kamera i Dypet",
+  "GotoUnderground": "Josha viste deg ⟦1⟧et bilde av en\nskikkelse⟦2⟧ på et stykke av en\nsteintavle fra ⟦3⟧Dypet⟦4⟧. Hun tror det\ner et spor etter et folk som en gang\nbodde der.\n\nRobbie vil ned i Dypet for å lete etter\nflere slike avbildninger. Han vil ha deg\nmed i tilfelle dere må ta et bilde med\n⟦5⟧kameraet⟦6⟧ på Purah-tavla. Møt ham\nved avgrunnen sør for Speiderfortet.",
+  "TakePicture": "Du fant Robbie nede i Dypet under\navgrunnen. Han aktiverte ⟦1⟧kameraet⟦2⟧\nditt og ba deg prøve å ta et ⟦3⟧bilde⟦4⟧\nav en statue like ved.\n\nStatuen ligner veldig på\n⟦5⟧skikkelsen⟦6⟧ på tavlebiten som Josha\nundersøker.",
+  "ReturnBaseCamp": "Du tok et bilde av statuen. Robbie\nsyntes den mystiske skikkelsen kom godt\nfram på bildet.\n\nDra til Speiderfortet og vis Josha\nbildet.",
+  "Complete": "Du dro tilbake til Speiderfortet med\nbildet av statuen. Josha sa at du hadde\ngjort en stor oppdagelse som kan hjelpe\ndere å forstå hva Dypet egentlig er.\n\nNå vil hun gå gjennom andres funn fra\nDypet. Hun håper å finne flere biter av\nsteintavler med bilder av dette mystiske\nfolket."
+}

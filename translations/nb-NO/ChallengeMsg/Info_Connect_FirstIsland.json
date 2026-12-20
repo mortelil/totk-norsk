@@ -1,0 +1,16 @@
+{
+  "Name": "Et rop fra Dypet",
+  "Sky": "En statue ved slottsporten på Det store\nplatået ledet deg til ruinene av Tidens\ntempel. Der fikk du en oppgave av en\nmystisk stemme. Hvem kan det være?\n\nStemmen ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\ntempelet der stemmen kommer fra.",
+  "Collect1st": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ett øye i en avgrunn.",
+  "Collect2nd": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ⟦1⟧ ⟦2⟧.",
+  "Collect3rd": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ⟦1⟧ ⟦2⟧.",
+  "SkyGather": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet alle fire øynene i\navgrunnene. Nå gjenstår det bare å bære\ndem gjennom Dypet til stedet stemmen\nkommer fra.",
+  "Minus1st": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ⟦1⟧ av øynene i avgrunnene\nog båret ⟦2⟧ av dem dit stemmen kommer\nfra.",
+  "Minus2nd": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ⟦1⟧ av øynene i avgrunnene\nog båret ⟦2⟧ av dem dit stemmen kommer\nfra.",
+  "Minus3rd": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ⟦1⟧ av øynene i avgrunnene\nog båret ⟦2⟧ av dem dit stemmen kommer\nfra.",
+  "Minus4th": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ⟦1⟧ av øynene i avgrunnene\nog båret ⟦2⟧ av dem dit stemmen kommer\nfra.",
+  "Minus5th": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ⟦1⟧ av øynene i avgrunnene\nog båret ⟦2⟧ av dem dit stemmen kommer\nfra.",
+  "Minus6th": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet ⟦1⟧ av øynene i avgrunnene\nog båret ⟦2⟧ av dem dit stemmen kommer\nfra.",
+  "MinusGather": "En stemme ba deg kaste fire øyne i hver\nsin avgrunn og bære dem til stedet under\nruinene av Tidens tempel der stemmen\nkommer fra.\n\nDu har kastet alle fire øynene i\navgrunnene og båret ⟦1⟧ av dem dit\nstemmen kommer fra.",
+  "Complete": "Du har kastet alle øynene i avgrunnene\nog båret dem dit stemmen kom fra. Nå kan\ndu snakke med den mystiske statuen."
+}

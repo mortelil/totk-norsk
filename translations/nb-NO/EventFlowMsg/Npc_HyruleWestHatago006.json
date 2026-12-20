@@ -1,0 +1,22 @@
+{
+  "WakkaCharm": "Er det en ringkrans?",
+  "BoneHorse": "Er det et monster, eller ...",
+  "GoldHorse": "Det er en helt spesiell hest.",
+  "LargeHorse": "Temmet du den der?",
+  "Talk2000": "⟦1⟧⟦2⟧Jeg vet, jeg vet. De kostbare hvite\ngeitene ved Tabanthabruas stall er de\nsøteste du noensinne har sett, ikke\n⟦3⟧sant? IKKE SANT! Det overrasker deg vel\nikke at jeg er svært nøye med fôret\nderes. Jeg vil jo at de skal holde seg\nfriske!",
+  "Talk2002": "⟦1⟧⟦2⟧⟦3⟧For ikke så lenge siden fikk jeg tak i\nen spesiell oppskrift. Når som helst nå\nkan jeg vise de elskede geitene mine hva\njeg duger til på kjøkkenet ⟦4⟧...⟦5⟧",
+  "Talk2001": "⟦1⟧⟦2⟧⟦3⟧⟦4⟧Først må jeg samle ingrediensene ... Så,\n⟦5⟧så lenge jeg ikke mister den spesielle\noppskriften ... skal jeg nok klare å\nlage så deilig fôr at de søte geitene\nbreker av ⟦6⟧glede!⟦7⟧",
+  "near0003": "Det spesielle geitefôret ...",
+  "Talk1003": "⟦1⟧⟦2⟧Takk for at du fant de hvite geitene! ⟦3⟧De står der borte og gumler på fôret til\n⟦4⟧prinsesse Zelda⟦5⟧ som om ingenting ⟦6⟧hadde\n⟦7⟧hendt. Eh ... Hvis det ikke er til bry,\nhvorfor ikke gå bort og se på de lodne\nsmå ansiktene deres? De vil nok gjerne\ntilbringe litt tid med karen som reddet\ndem.",
+  "Talk1005": "⟦1⟧⟦2⟧Takk for at du fant de hvite geitene! ⟦3⟧De\ngumler på det spesielle fôret til\n⟦4⟧prinsesse Zelda⟦5⟧ som om ingenting hadde\n⟦6⟧⟦7⟧hendt. Du kan se det på de små øynene\n⟦8⟧deres ... De er takknemlige overfor\nmannen som reddet dem.",
+  "Talk1004": "⟦1⟧⟦2⟧Du stikker vel innom neste gang du er i\nområdet? Jeg skal ⟦3⟧ønske deg hjertelig\nvelkommen tilbake, og det vet jeg at de\nhvite geitene også vil!",
+  "Move_01": "⟦1⟧Jeg kommer til å lage virkelig godt fôr\ni dag. Jeg ser for meg de glade små\ngeitefjesene allerede!",
+  "Move_02": "⟦1⟧⟦2⟧Puh! Jeg har jammen jobbet i ⟦3⟧dag! Jeg er\nstøl etter å ha tatt meg av geitene, men\ni stallen blir det godt å slappe av.",
+  "Weather_01": "⟦1⟧På uttrykket deres kan du se at geitene\ntåler å bli litt våte i regnet. Men jeg\ntrekker inn under tak, så jeg slipper å\nbli forkjølet.",
+  "Weather_02": "⟦1⟧Jeg la hele hjertet mitt i geitefôret,\nog nå har regnet ødelagt det ...",
+  "Weather_03": "⟦1⟧⟦2⟧Geiter har imponerende appetitt.\n⟦3⟧Tordenen kan rumle, men de bare gumler\nvidere på fôret, helt rolige.",
+  "near0001": "Matetid!",
+  "near0002": "Det øser ned!",
+  "near0005": "Fôret blir vått ...",
+  "near0004": "Menyen for morgendagens fôr er ..."
+}
