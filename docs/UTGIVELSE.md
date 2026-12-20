@@ -6,6 +6,6 @@
 
 Last ned **TOTK-Norsk-v0.2.0.zip** under Assets. Flytt eventuell gammel **Norsk**-mappe ut av modmappen først. Pakk ut ZIP-en, aktiver **Norsk**, velg **English (UK)** og start spillet på nytt.
 
-Bygget fra originalressurser for spillversjon **1.4.3**. Alle 44 129 oversatte tekst-ID-er og tilhørende kontrollkoder er kontrollert mot UK-arkivet. Arkivets gjenlesing, ZIP-innhold og sjekksum kontrolleres ved bygging. Denne utgaven er ikke testkjørt i spillet; andre spillversjoner, Yuzu og direkte installasjon på Switch er ikke testet.
+Bygget fra originalressurser for spillversjon **1.4.3**. Alle 44 129 oversatte tekst-ID-er og tilhørende kontrollkoder er kontrollert mot UK-arkivet. Arkivets gjenlesing, ZIP-innhold og sjekksum kontrolleres ved bygging. Modpakken kan brukes med emulatorer og TOTK Recomp med støtte for RomFS-modder. **Testet med TOTK Recomp.** Emulatorer, andre spillversjoner og direkte installasjon på Switch er ikke bekreftet testet.
 
-[Installasjonsveiledning](https://github.com/mortelil/totk-norsk/blob/v0.2.0/docs/INSTALLASJON.md) · [Rapporter feil](https://github.com/mortelil/totk-norsk/issues/new/choose)
+[Installasjonsveiledning](https://github.com/mortelil/totk-norsk/blob/main/docs/INSTALLASJON.md) · [Rapporter feil](https://github.com/mortelil/totk-norsk/issues/new/choose)

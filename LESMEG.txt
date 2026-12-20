@@ -1,17 +1,19 @@
 Tears of the Kingdom på norsk – v0.2.0
 
 Ferdig modpakke for spillversjon 1.4.3. Erstatter English (UK) / britisk engelsk (EUen).
+Kan brukes med emulatorer og TOTK Recomp med støtte for RomFS-modder.
+Testet med TOTK Recomp. Emulatorer er ikke bekreftet testet.
 Ingen Python, Zstandard eller terminalkommandoer er nødvendig.
 
 1. Lukk spillet. Ved oppdatering: Flytt den gamle Norsk-mappen ut av modmappen først.
-2. Pakk TOTK-Norsk-v0.2.0.zip direkte ut i spillets mods-mappe.
-3. Kontroller stien: mods/Norsk/romfs/Mals/EUen.Product.142.sarc.zs
-4. Aktiver Norsk i modmenyen.
+2. Pakk TOTK-Norsk-v0.2.0.zip direkte ut i spillets modmappe i emulatoren eller Recomp.
+3. Kontroller stien fra modmappen: Norsk/romfs/Mals/EUen.Product.142.sarc.zs
+4. Aktiver Norsk i emulatorens modinnstillinger eller i Recomp-modmenyen.
 5. Velg English (UK). Ved separate region- og språkvalg: Europa og engelsk.
 6. Start spillet på nytt.
 
 v0.1.0 erstattet amerikansk engelsk. Ikke behold den gamle filen i modmappen.
-Bygg og arkivinnhold er kontrollert. Utgaven er ikke testkjørt i spillet.
+Bygg og arkivinnhold er kontrollert.
 
 Detaljert installasjon:
 https://github.com/mortelil/totk-norsk/blob/main/docs/INSTALLASJON.md

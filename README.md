@@ -4,21 +4,23 @@
 
 Les dialog, oppdrag, kartnavn og gjenstandsbeskrivelser på norsk. Modden bruker den britisk-engelske språkplassen.
 
-**Spillutgave** · TOTK Recomp · Switch 1.4.3<br>
+**Spillversjon** · 1.4.3<br>
+**Kan brukes med** · Emulatorer og TOTK Recomp med støtte for RomFS-modder<br>
+**Testet med** · TOTK Recomp<br>
 **Du trenger** · En fungerende installasjon av spillet. Ingen Python eller ekstra verktøy er nødvendig.
 
 ![The Legend of Zelda: Tears of the Kingdom – Zelda snakker med Link under slottet](skjermbilde.png)
 
 ## Slik kommer du i gang
 
-1. Last ned release-ZIP-filen og pakk den ut direkte i spillets `mods`-mappe.
-2. Kontroller at du har `mods/Norsk/romfs/Mals/EUen.Product.142.sarc.zs`.
-3. Aktiver **Norsk** i modmenyen.
+1. Last ned release-ZIP-filen og pakk den ut direkte i spillets modmappe i emulatoren eller Recomp.
+2. Kontroller at du har `Norsk/romfs/Mals/EUen.Product.142.sarc.zs` i modmappen.
+3. Aktiver **Norsk** i emulatorens modinnstillinger eller i Recomp-modmenyen.
 4. Velg **English (UK) / britisk engelsk (EUen)** og start spillet på nytt.
 
 Ved oppdatering fra v0.1.0: Fjern eller flytt den gamle **Norsk**-mappen ut av modmappen først. Den gamle utgaven erstattet amerikansk engelsk.
 
-Bruker du Yuzu? [Se hvor du skal legge språkpakken](docs/INSTALLASJON.md#yuzu-på-pc).
+[Finn riktig modmappe for emulator eller Recomp](docs/INSTALLASJON.md#finn-modmappen).
 
 ## Hjelp og bidrag
 
