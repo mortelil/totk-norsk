@@ -9,7 +9,7 @@ Les dialog, oppdrag, kartnavn og gjenstandsbeskrivelser på norsk. Modden bruker
 **Testet med** · TOTK Recomp<br>
 **Du trenger** · En fungerende installasjon av spillet. Ingen Python eller ekstra verktøy er nødvendig.
 
-![The Legend of Zelda: Tears of the Kingdom – Zelda snakker med Link under slottet](skjermbilde.png)
+![The Legend of Zelda: Tears of the Kingdom – Wortsworth forteller på norsk om notatene i Kakariko](skjermbilde.png)
 
 ## Slik kommer du i gang
 
