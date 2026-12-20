@@ -1,25 +1,27 @@
 # Bygging og kontroll
 
-Kjør fra prosjektroten med Python 3.10 eller nyere og kommandolinjeprogrammet Zstandard (kommandoen `zstd`). Bruk UTF-8. Begge kontrollene under kan kjøres uten spillfiler.
+Spillere bruker den ferdige ZIP-filen; Python og Zstandard trengs bare for å bygge utgivelsen.
+
+Kjør fra prosjektroten med Python 3.10 eller nyere og `zstd` på søkestien:
 
 ```sh
 python3 patcher/norsk.py
 python3 tools/utgave.py
+python3 tools/utgave.py --pakke --romfs "/sti/til/romfs"
 ```
 
-Den første kontrollerer blant annet unike nøkler, UTF-8, markørrekkefølge og et SHA-256-avtrykk av alle filnavn, ID-er og antall markører. Den andre sammenligner [statistikken](STATUS.md) med kildene. Retting av tekst krever ingen endring i skjemaet. Ved ny spillversjon må vedlikeholderen gjennomgå ID-er, koder og filkontroller på nytt.
+Bygget leser `romfs.bin` og `index.json`, eller utpakkede `Mals/EUen.Product.142.sarc.zs` og `Pack/ZsDic.pack.zs`. Begge originalressursene må ha de forventede kontrollsummene for spillversjon 1.4.3. Originalene endres ikke.
 
-## Lokal referanse og spilltest
+Pakkekommandoen bygger først modden, kontrollerer tekst-ID-er og markører, leser alle endrede meldinger tilbake og kontrollerer det komprimerte arkivet. Den avviser en eksisterende `lokalt/Norsk`-mappe og eksisterende utgivelsesfiler. Flytt tidligere bygg ut før du bygger på nytt.
 
-```sh
-python3 patcher/norsk.py "/sti/til/romfs" --referanse
-python3 patcher/norsk.py "/sti/til/romfs"
-```
+ZIP-en inneholder bare `Norsk/romfs/Mals/EUen.Product.142.sarc.zs`, `Norsk/LESMEG.txt` og `Norsk/RIGHTS.md`. Den inneholder ikke Python, oversettelseskilder, komprimeringsordboken eller hele spillarkivet. ZIP-innholdet sammenlignes med byggefilene. ZIP og `SHA256SUMS.txt` havner i `dist`.
 
-Første kommando er valgfri. Den lager lesbare originaltekster i `lokalt/en` med samme ressurser og ID-er. Andre kommando henter kontrollkodene fra spillet, erstatter de valgte oppføringene, pakker og leser resultatet tilbake. Se [installasjon](INSTALLASJON.md) for test i spillet. Bruk en ny mappe for hvert bygg. Del aldri innholdet i `lokalt`.
+## Overgang til English (UK)
 
-## Utgivelse
+Ved overgangen til v0.2.0 ble alle 44 129 oversatte tekst-ID-er kontrollert mot EUen. Kontrollkodene i disse feltene var identiske med USen-kilden. Selve utgaven bygges fra EUen; uendrede tekster følger dermed britisk engelsk. Statistikkens opprinnelige grunntall er fra USen.
 
-Oppdater versjon i verktøyet, dokumentasjonen og endringsloggen. Kjør `python3 tools/utgave.py --status`, les gjennom endringene og kjør `python3 tools/utgave.py --pakke` i en ren kopi. ZIP og SHA256SUMS.txt skrives i `dist`. Bare filene i pakkelista tas med. Kontroller med `sha256sum -c SHA256SUMS.txt` i den mappa, pakk ut og prøvebygg på nytt. Opprett utgivelsen manuelt fra den testede commit-en.
+## Før publisering
 
-Bare kontroll uten spillfiler egner seg for offentlig CI. Hold lokal referanse, generert mod og alle originalressurser utenfor automatiserte opplastinger.
+Kontroller sjekksummen, pakk ut ZIP-en i en tom testmappe og kontroller mappestrukturen. Kontroller tekst og knapper i spillet når et fungerende testoppsett er tilgjengelig; oppgi eksplisitt om spilltest ikke er utført.
+
+Bare den ferdige modpakken og sjekksummen skal legges ved utgivelsen. Hold originalressurser, `romfs.bin`, `index.json` og eventuell lokal referanse utenfor GitHub. Kildene forblir redigerbare i `translations/nb-NO`.

@@ -1,33 +1,29 @@
 # Installer norsk i The Legend of Zelda: Tears of the Kingdom
 
-Bruk TOTK Recomp · Switch 1.4.3. Tallet 142 i filnavnet er riktig. Andre knappeoppsett kan endre samme arkiv.
+Denne ferdige modpakken er bygget for **spillversjon 1.4.3** og erstatter **English (UK) / britisk engelsk (EUen)**. Du trenger ikke Python, Zstandard eller terminalkommandoer for å installere den. Tallet 142 i arkivnavnet er riktig for dette bygget.
 
-## Før du begynner
+## TOTK Recomp
 
-Bruk din egen lovlig anskaffede spillkopi. Du trenger Python 3.10 eller nyere og kommandolinjeprogrammet Zstandard (kommandoen `zstd`). Sjekk i terminalen med `python3 --version` og `zstd --version`. På SteamOS kan du bruke skrivebordsmodus og en terminal i et Linux-miljø som har tilgang til spillmappa.
-
-## Lag modden
-
-1. Lukk spillet. Last ned `TOTK-Norsk-v0.1.0.zip` og `SHA256SUMS.txt` fra https://github.com/mortelil/totk-norsk/releases/latest. Velg den navngitte ZIP-fila under utgivelsen.
-2. Åpne en terminal i nedlastingsmappa og kjør `sha256sum -c SHA256SUMS.txt`. Fortsett bare ved godkjent kontroll.
-3. Pakk ut ZIP-fila i en ny, skrivbar mappe. Åpne mappa med `LESMEG.txt` i terminalen.
-4. Finn spillets `romfs`-mappe. Velg mappa med `romfs.bin` og `index.json`. Verktøyet leser bare ressursene `Mals/USen.Product.142.sarc.zs` og `Pack/ZsDic.pack.zs` fra spillarkivet. Utpakkede filer med disse to relative stiene kan også brukes. Ikke bruk PC- eller Xbox-variantene fra andre modder.
-5. Bytt ut eksempelstien i kommandoen under med stien til denne mappa. Behold anførselstegnene.
-
-```sh
-python3 patcher/norsk.py "/sti/til/romfs"
-```
-
-6. Vent til terminalen viser «Ferdig». Originalene blir bare lest. Kopier hele mappa `Norsk` fra `lokalt` til kjøremiljøets mods-mappe. I oppsettet som ble undersøkt, ligger `mods` i samme mappe som programmet `totk`.
-7. Sjekk at du nå har `mods/Norsk/romfs/Mals/USen.Product.142.sarc.zs`. Unngå dobbelt mappenavn. Aktiver Norsk i modmenyen, velg amerikansk engelsk og start på nytt.
-8. Åpne utstyrsmenyen og les en gjenstandsbeskrivelse. Se etter norsk tekst og riktige bokstaver. Ved problemer, slå av andre tekstmodder og prøv igjen.
+1. Lukk spillet og last ned **TOTK-Norsk-v0.2.0.zip** fra [siste utgivelse](https://github.com/mortelil/totk-norsk/releases/latest). Velg denne filen under **Assets**, ikke «Source code».
+2. Finn spillets **mods**-mappe. I oppsettet som er undersøkt, ligger den ved siden av programmet **totk** / **totk.exe**.
+3. Ved oppdatering: Flytt den gamle **Norsk**-mappen ut av modmappen først. Dette er viktig ved overgang fra v0.1.0, som erstattet amerikansk engelsk.
+4. Pakk ut ZIP-filen direkte i **mods**. ZIP-filen inneholder allerede mappen **Norsk**.
+5. Kontroller at stien er **mods/Norsk/romfs/Mals/EUen.Product.142.sarc.zs**. Unngå **Norsk/Norsk** eller en ekstra mappe med ZIP-filens navn.
+6. Start spillet, aktiver **Norsk** i modmenyen og velg **English (UK)** / **britisk engelsk** som spillspråk. Hvis oppsettet bruker region og språk separat, velg **Europa** og **engelsk**.
+7. Start spillet på nytt. Kontroller norsk tekst og æ, ø og å i en gjenstandsbeskrivelse og en samtale.
 
 ## Yuzu på PC
 
-Bruk samme Switch-versjon og uendrede spillfiler som beskrevet ovenfor. Følg trinn 3–5 for å lage språkpakken. Når verktøyet viser «Ferdig», høyreklikker du på spillet i Yuzu og velger **Open Mod Data Location**. Kopier hele mappa `Norsk` fra `lokalt` dit. Sjekk at stien under denne mappa er `Norsk/romfs/Mals/USen.Product.142.sarc.zs`. Aktiver Norsk under spillets tillegg og velg amerikansk engelsk. Start spillet på nytt.
+Pakken er bygget for spillversjon 1.4.3. Installasjon i Yuzu er ikke testet med denne utgaven.
 
-## Fjern oversettelsen
+Høyreklikk spillet og velg **Open Mod Data Location**. Pakk ZIP-filen ut der, slik at **Norsk/romfs/Mals/EUen.Product.142.sarc.zs** ligger i modmappen. Aktiver **Norsk** under spillets tillegg. Velg **English (UK)**; hvis region og språk velges separat, bruk **Europa** og **engelsk**. Start spillet på nytt.
 
-Lukk spillet og flytt `Norsk` ut av modmappa. Start spillet på nytt.
+## Slå av eller fjern
 
-[Hjelp og konflikter](https://github.com/mortelil/totk-norsk/blob/main/docs/FEILSOKING.md)
+Slå av **Norsk** i modmenyen, eller lukk spillet og flytt **Norsk** ut av modmappen. Start på nytt for å få britisk engelsk tilbake. Originalfilene endres ikke.
+
+## Kontroll og kompatibilitet
+
+**SHA256SUMS.txt** er tilgjengelig som valgfri nedlastingskontroll. Pakken er bygget og teknisk kontrollert fra lokale originalressurser, men denne utgaven er ikke testkjørt i spillet. Andre spillversjoner og direkte installasjon på Switch er ikke testet. Modder som endrer samme EUen-språkarkiv, kan overstyre oversettelsen.
+
+[Hjelp og konflikter](FEILSOKING.md)

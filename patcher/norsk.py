@@ -1,5 +1,5 @@
 GAME='totk'
-FILES={'Mals/USen.Product.142.sarc.zs': 'cc2c8c4f456ea62b97b125d19d06e792fc364d13758b8481a9bd554fd41f1470', 'Pack/ZsDic.pack.zs': 'b3fe439759d4ea1786d1ab8c62b75d6f713ac65ebf35c7d734f2ddfcc7a931d3'}
+FILES={'Mals/EUen.Product.142.sarc.zs': '0bca7ad8f148872a36a73af4c47402b56da3a9f96dc00beee08082f945e76915', 'Pack/ZsDic.pack.zs': 'b3fe439759d4ea1786d1ab8c62b75d6f713ac65ebf35c7d734f2ddfcc7a931d3'}
 from formatarkiv import (Path, json, re, unique, split, encode, local_code, sarc,
                           message, repack, read)
 import argparse
