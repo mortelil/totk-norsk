@@ -1,10 +1,10 @@
-# Installasjon · Tears of the Kingdom v0.1.0
+# Installer norsk i The Legend of Zelda: Tears of the Kingdom
 
-Bygg kontrollert med Tears of the Kingdom 1.4.3 for Nintendo Switch og filene fra TOTK Recomp 0.4.1 i et Linux-miljø på SteamOS. Selve spillet er ikke prøvekjørt med denne utgaven. Direkte installasjon på Switch, andre spillversjoner og egne tillegg er ikke testet. Filnavnets 142 er riktig for dette bygget. Modder for PC- og Xbox-knapper kan endre samme arkiv.
+Bruk TOTK Recomp · Switch 1.4.3. Tallet 142 i filnavnet er riktig. Andre knappeoppsett kan endre samme arkiv.
 
 ## Før du begynner
 
-Bruk din egen lovlig anskaffede spillkopi. Du trenger Python 3.10 eller nyere og kommandolinjeprogrammet Zstandard (kommandoen `zstd`). Sjekk i terminalen med `python3 --version` og `zstd --version`. På SteamOS kan du bruke skrivebordsmodus og en terminal i et Linux-miljø som har tilgang til spillmappa. Bygget er testet i Distrobox på SteamOS. Windows og selve Steam Deck-maskinvaren er ikke verifisert.
+Bruk din egen lovlig anskaffede spillkopi. Du trenger Python 3.10 eller nyere og kommandolinjeprogrammet Zstandard (kommandoen `zstd`). Sjekk i terminalen med `python3 --version` og `zstd --version`. På SteamOS kan du bruke skrivebordsmodus og en terminal i et Linux-miljø som har tilgang til spillmappa.
 
 ## Lag modden
 
@@ -22,8 +22,8 @@ python3 patcher/norsk.py "/sti/til/romfs"
 7. Sjekk at du nå har `mods/Norsk/romfs/Mals/USen.Product.142.sarc.zs`. Unngå dobbelt mappenavn. Aktiver Norsk i modmenyen, velg amerikansk engelsk og start på nytt.
 8. Åpne utstyrsmenyen og les en gjenstandsbeskrivelse. Se etter norsk tekst og riktige bokstaver. Ved problemer, slå av andre tekstmodder og prøv igjen.
 
-## Oppdater eller fjern
+## Fjern oversettelsen
 
-Bygg hver ny versjon i en ny mappe med de uendrede originalene. Flytt gammel `Norsk` ut av mods-mappa mens spillet er lukket og kopier inn den nye. Behold den gamle til du har prøvd den nye. Slå av modden eller flytt den ut og start på nytt for å gå tilbake. La spillfiler og lagrede spill ligge urørt.
+Lukk spillet og flytt `Norsk` ut av `mods`. Start spillet på nytt.
 
 [Hjelp og konflikter](https://github.com/mortelil/totk-norsk/blob/main/docs/FEILSOKING.md)
